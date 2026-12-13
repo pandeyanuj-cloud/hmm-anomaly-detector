@@ -1,0 +1,18 @@
+[
+    {
+        "hidden_states": 2,
+        "validation_log_likelihood": -3.727586824368204
+    },
+    {
+        "hidden_states": 3,
+        "validation_log_likelihood": -3.7997633538762168
+    },
+    {
+        "hidden_states": 4,
+        "validation_log_likelihood": -3.5338543228121173
+    },
+    {
+        "hidden_states": 5,
+        "validation_log_likelihood": -3.4592334785209546
+    }
+]
